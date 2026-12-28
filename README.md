@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # classwork_2
 
 A new Flutter project.
@@ -19,3 +20,6 @@ samples, guidance on mobile development, and a full API reference.
 =======
 # mobile-app-development
 >>>>>>> origin/main
+=======
+# mobile1-development
+>>>>>>> 47a65fcdb234868f4f46d0635c33a3c25adcb647
